@@ -1,0 +1,120 @@
+Executive License
+
+Copyright (c) 2026 CronBlocks. All rights reserved.
+
+"Software" means Executive's built binaries, header files, executables,
+installers, and distributable packages, together with their associated
+documentation, and -- when access to them has been granted -- the
+source files. All of these components and pieces, individually and
+together, comprise the definition of Software for the purposes of
+granting license to any individual, group, or entity.
+
+CronBlocks remains the sole owner of the Software, and retains all
+right, title, and interest in and to it (including all copies,
+modifications, and derivative works), except for the rights expressly
+granted below.
+
+This is a conditionally permissive license: no permission of any kind
+is granted to any individual, group, or entity unless and until
+CronBlocks has explicitly granted it, under one or more of the tiers
+below.
+
+"Licensee" means an individual, group, or entity to whom CronBlocks
+has explicitly granted permission under one or more of the following
+tiers.
+
+
+1. Use Grant
+
+   A Licensee to whom a use permission is granted may use the
+   Software as is, including as a runtime engine, such as to build
+   and run the Licensee's own software or simulation modules upon
+   it, for the Licensee's own purposes. This tier, by itself, grants
+   no right or permission to distribute the Software to any other
+   individual, group, or entity.
+
+
+2. Redistribution Grant
+
+   A Licensee to whom a redistribution permission is granted may,
+   in addition, redistribute the Software's binaries (object code,
+   including in embedded or bundled form), together with the
+   Licensee's own modules built upon it, to the Licensee's own
+   customers and end users, as the Licensee sees fit, as part of or
+   in support of the Licensee's own software. No right is granted to
+   such customers or end users to use, copy, modify, or further
+   distribute the Software independently, nor to sublicense
+   the Software to any other party, except as CronBlocks may
+   separately and explicitly permit.
+
+
+3. Source Grant
+
+   A Licensee to whom the Software's source files are provided may
+   modify that source to suit the Licensee's own specific needs,
+   subject to the following conditions:
+
+   - Any bug the Licensee finds in the original, unmodified Software
+     should be reported to CronBlocks, to help improve the original
+     Software.
+
+   - The original creator's (CronBlocks') attribution, including the
+     CronBlocks icon, shall remain intact in the Licensee's modified
+     application, UNLESS the Licensee's own changes supersede the
+     majority of the core functionality originally provided by the
+     Software -- in which case the Licensee may update or remove that
+     attribution, including the CronBlocks icon, for the Licensee's
+     own resulting product.
+
+
+4. Restrictions
+
+   These restrictions apply to every Licensee, and to every customer
+   and end user of a Licensee's own software built upon this Software,
+   regardless of any tier:
+
+   - No one may reverse engineer, decompile, disassemble, or otherwise
+     attempt to derive the source code, underlying ideas, algorithms,
+     structure, or organization of the Software's binaries, by any
+     means -- including through the use of AI- or machine-learning-
+     assisted analysis or reconstruction tools -- except to the extent
+     that applicable laws expressly permit such restrictions,
+     notwithstanding this limitation.
+
+   - No one may use the Software's source code, or any other material
+     CronBlocks has provided under Section 3, to train, fine-tune,
+     evaluate, or otherwise build any artificial intelligence or
+     machine-learning model, nor to prepare training or evaluation
+     data for one.
+
+
+5. Ethical Use
+
+   The Software is intended to be used ethically -- not to harm any
+   person in any way, or any form.
+   
+   Each Licensee, and every customer and end user of a Licensee's
+   own software built using this Software, is solely responsible for
+   their own use of the Software.
+   
+   CronBlocks, its associates, employees, and directors, are not,
+   by virtue of this license or of the Software, a party to any
+   malicious use, and shall bear no liability of any kind arising
+   from any use of the Software by any Licensee, customer, or end user,
+   for any activity CronBlocks did not itself carry out.
+
+
+All of the foregoing is subject to the following:
+
+The above copyright notice and this permission notice shall be included
+in all copies or substantial portions of the Software, except to the
+extent that Section 3 above permits a Licensee to update enough to
+remove the attribution.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHOR(S) OR COPYRIGHT HOLDER(S) BE LIABLE FOR ANY CLAIM, DAMAGES OR ANY
+OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS
+IN THE SOFTWARE.
